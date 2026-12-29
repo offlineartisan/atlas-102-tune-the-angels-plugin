@@ -1,10 +1,16 @@
 # atlas-102-tune-the-angels-plugin
 
-Physically modeled 4-voice SATB choir that sings typed lyrics & vowels from MIDI with zero samples
+**Chapel voices** · Stack four vowel registers into a choir.
+
+![Atlas 102 Chapel voices CLAP editor with Vowel, Blend, Scatter and Room controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [mtyas/tune-the-angels-plugin](https://github.com/mtyas/tune-the-angels-plugin) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Physically modeled 4-voice SATB choir that sings typed lyrics & vowels from MIDI with zero samples
 
 ## Download (Linux & macOS CLAP)
 
