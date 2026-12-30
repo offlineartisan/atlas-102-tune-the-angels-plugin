@@ -1,6 +1,6 @@
 [package]
 name = "atlas-102-tune-the-angels-plugin"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Physically modeled 4-voice SATB choir that sings typed lyrics & vowels from MIDI with zero samples"
